@@ -1,5 +1,7 @@
 # chatFlow for Homebrew
 
+chatFlow is an app for Mac and Windows that lets you write faster, whether by voice or by typing. You dictate into any program, completely locally if you wish, and as you type, chatFlow suggests sentences you have already written yourself. It also comes with your own dictionary with text snippets, flashcards that you open by voice command, translation, voice memos in your own trained voice, and a screenshot editor that edits images by voice command. Homebrew installs the Mac version.
+
 ```
 brew tap prestigexofficial/chatflow
 brew trust prestigexofficial/chatflow

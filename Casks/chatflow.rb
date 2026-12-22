@@ -4,7 +4,7 @@ cask "chatflow" do
 
   url "https://dl.chatflow.fast/updates/macos/chatFlow-#{version.csv.first}-#{version.csv.second}.dmg"
   name "chatFlow"
-  desc "Voice app for writing, voice memos and AI chat"
+  desc "Write faster by voice or keyboard: dictation, typing suggestions, snippets"
   homepage "https://chatflow.fast/"
 
   livecheck do
