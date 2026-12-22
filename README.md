@@ -1,8 +1,12 @@
 # chatFlow for Homebrew
 
 ```
-brew install --cask prestigexofficial/chatflow/chatflow
+brew tap prestigexofficial/chatflow
+brew trust prestigexofficial/chatflow
+brew install --cask chatflow
 ```
+
+`brew trust` is Homebrew's confirmation for sources outside its own list. Homebrew versions before 6.0 do not have it; skip that line there.
 
 Requires a Mac with Apple silicon and macOS 15 or later. chatFlow updates itself after the installation.
 
