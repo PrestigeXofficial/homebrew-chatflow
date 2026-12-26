@@ -1,6 +1,6 @@
 cask "chatflow" do
-  version "1.0.3,6"
-  sha256 "1cf422f18d97b03b5b7908ae1e38a943d7affecf90281385df3703e4551a0f95"
+  version "1.0.4,7"
+  sha256 "f4f46b1d1171885b7103f9d5b543b00efb1722149f03c9677c9d7ce22db8bea8"
 
   url "https://dl.chatflow.fast/updates/macos/chatFlow-#{version.csv.first}-#{version.csv.second}.dmg"
   name "chatFlow"
